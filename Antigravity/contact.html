@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Get in Touch | AI Hub</title>
+  <meta name="description" content="Contact AI Hub for questions, collaborations, or business inquiries. We'd love to hear from you.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+</head>
+<body>
+  <div class="bg-glow"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo"><span>🤖</span> AI Hub</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="ai-tools.html">AI Tools</a>
+        <a href="tutorials.html">Tutorials</a>
+        <a href="ai-news.html">AI News</a>
+        <a href="ai-earning.html">Earn with AI</a>
+        <a href="ai-prompts.html">AI Prompts</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-toggle">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero hero-page">
+    <div class="hero-content">
+      <div class="hero-badge">📬 We'd Love to Hear from You</div>
+      <h1>Get in <span class="gradient-text">Touch</span></h1>
+      <p>Have a question, collaboration idea, or business proposal? Send us a message and we'll get back to you within 24 hours.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="contact-grid fade-in">
+        <!-- Contact Form -->
+        <div>
+          <h2 style="margin-bottom: var(--space-xl);">Send Us a Message</h2>
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject" name="subject" required>
+                <option value="" disabled selected>Choose a topic</option>
+                <option value="question">General Question</option>
+                <option value="collaboration">Collaboration / Partnership</option>
+                <option value="business">Business Inquiry</option>
+                <option value="review">Tool Review Request</option>
+                <option value="tutorial">Tutorial Request</option>
+                <option value="feedback">Feedback</option>
+                <option value="bug">Report a Bug</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea id="message" name="message" placeholder="Tell us what's on your mind..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="align-self: flex-start;">Send Message ✨</button>
+          </form>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+          <div class="contact-info-card">
+            <div class="icon">❓</div>
+            <h3>General Questions</h3>
+            <p>Got a question about AI tools, tutorials, or anything else? We're happy to help. Just fill out the form and we'll respond as quickly as possible.</p>
+            <p style="color: var(--accent-cyan); margin-top: var(--space-md); font-weight: 600;">hello@aihub.com</p>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="icon">🤝</div>
+            <h3>Collaborations</h3>
+            <p>Interested in working together? We're open to guest posts, podcast appearances, joint content, and affiliate partnerships.</p>
+            <p style="color: var(--accent-purple); margin-top: var(--space-md); font-weight: 600;">partners@aihub.com</p>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="icon">🏢</div>
+            <h3>Business & Press</h3>
+            <p>Looking to feature your AI tool on our platform, sponsor content, or get press coverage? Reach out to our business team.</p>
+            <p style="color: var(--accent-green); margin-top: var(--space-md); font-weight: 600;">business@aihub.com</p>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="icon">⏰</div>
+            <h3>Response Time</h3>
+            <p>We typically respond within <strong>24 hours</strong> on business days. For urgent matters, please indicate so in your subject line.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Common Questions</span>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="cards-grid fade-in" style="grid-template-columns: 1fr 1fr;">
+        <div class="prompt-card">
+          <h3>Can I submit a guest post?</h3>
+          <p style="color: var(--text-secondary); margin-top: var(--space-sm);">Yes! We welcome guest contributions from AI enthusiasts and professionals. Use the contact form and select "Collaboration" as the subject. Include a brief pitch and 2-3 topic ideas.</p>
+        </div>
+        <div class="prompt-card">
+          <h3>Can you review my AI tool?</h3>
+          <p style="color: var(--text-secondary); margin-top: var(--space-sm);">We review AI tools based on reader demand and editorial fit. Select "Tool Review Request" from the form and include details about your tool, target audience, and what makes it unique.</p>
+        </div>
+        <div class="prompt-card">
+          <h3>Do you offer sponsored content?</h3>
+          <p style="color: var(--text-secondary); margin-top: var(--space-sm);">We offer clearly labeled sponsored posts and partnerships. All sponsored content goes through our editorial review to ensure quality and relevance for our readers.</p>
+        </div>
+        <div class="prompt-card">
+          <h3>Can I request a specific tutorial?</h3>
+          <p style="color: var(--text-secondary); margin-top: var(--space-sm);">Absolutely! We love hearing what our readers want to learn. Select "Tutorial Request" and describe the topic. Popular requests get prioritized in our content calendar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo"><span>🤖</span> AI Hub</a>
+          <p>Your go-to resource for the best AI tools, tutorials, and tips. Helping you work smarter and earn more with artificial intelligence.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <a href="ai-tools.html">AI Tools</a>
+          <a href="tutorials.html">Tutorials</a>
+          <a href="ai-news.html">AI News</a>
+          <a href="ai-earning.html">Earn with AI</a>
+          <a href="ai-prompts.html">AI Prompts</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+        <div class="footer-col">
+          <h4>Follow Us</h4>
+          <a href="#">Twitter / X</a>
+          <a href="#">YouTube</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 AI Hub. All rights reserved.</span>
+        <div class="footer-social">
+          <a href="#" title="Twitter">𝕏</a>
+          <a href="#" title="YouTube">▶</a>
+          <a href="#" title="LinkedIn">in</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

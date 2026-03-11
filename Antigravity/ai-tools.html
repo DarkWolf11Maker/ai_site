@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Tools — Reviews, Comparisons & Top Picks | AI Hub</title>
+  <meta name="description" content="Discover the best AI tools of 2026. In-depth reviews, comparisons, and curated lists for ChatGPT, Midjourney, Runway ML, Notion AI, and more.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+</head>
+<body>
+  <div class="bg-glow"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo"><span>🤖</span> AI Hub</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="ai-tools.html">AI Tools</a>
+        <a href="tutorials.html">Tutorials</a>
+        <a href="ai-news.html">AI News</a>
+        <a href="ai-earning.html">Earn with AI</a>
+        <a href="ai-prompts.html">AI Prompts</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-toggle">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero hero-page">
+    <div class="hero-content">
+      <div class="hero-badge">🛠️ Tools & Reviews</div>
+      <h1>The Best <span class="gradient-text">AI Tools</span> of 2026</h1>
+      <p>In-depth reviews, side-by-side comparisons, and expertly curated lists to help you choose the perfect AI tools for your needs.</p>
+    </div>
+  </section>
+
+  <!-- Filter -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="categories fade-in" style="margin-bottom: var(--space-3xl);">
+        <button class="category-pill active" onclick="filterTools('all')">🔥 All Tools</button>
+        <button class="category-pill" onclick="filterTools('chatbot')">💬 Chatbots</button>
+        <button class="category-pill" onclick="filterTools('image')">🎨 Image AI</button>
+        <button class="category-pill" onclick="filterTools('video')">🎬 Video AI</button>
+        <button class="category-pill" onclick="filterTools('productivity')">⚡ Productivity</button>
+        <button class="category-pill" onclick="filterTools('writing')">✍️ Writing</button>
+      </div>
+
+      <div class="cards-grid">
+        <!-- ChatGPT -->
+        <div class="card fade-in searchable-card" data-category="chatbot">
+          <div class="card-image-placeholder gradient-1">💬</div>
+          <div class="card-body">
+            <span class="card-tag">Chatbot</span>
+            <h3>ChatGPT — The AI That Started It All</h3>
+            <p>OpenAI's flagship chatbot remains the most versatile AI assistant. From writing to coding to analysis, ChatGPT does it all. We review GPT-5's latest capabilities.</p>
+            <div class="card-meta">
+              <span>⭐ 4.9/5</span>
+              <span>💰 Free + $20/mo</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Midjourney -->
+        <div class="card fade-in searchable-card" data-category="image">
+          <div class="card-image-placeholder gradient-2">🎨</div>
+          <div class="card-body">
+            <span class="card-tag purple">Image AI</span>
+            <h3>Midjourney — The King of AI Art</h3>
+            <p>Create stunning, photorealistic images and artwork with the most popular AI image generator. V7 brings unbelievable quality and control.</p>
+            <div class="card-meta">
+              <span>⭐ 4.8/5</span>
+              <span>💰 From $10/mo</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Runway ML -->
+        <div class="card fade-in searchable-card" data-category="video">
+          <div class="card-image-placeholder gradient-4">🎬</div>
+          <div class="card-body">
+            <span class="card-tag orange">Video AI</span>
+            <h3>Runway ML — AI Video Generation</h3>
+            <p>Transform text and images into stunning videos. Runway's Gen-4 model produces cinema-quality AI video clips that will blow your mind.</p>
+            <div class="card-meta">
+              <span>⭐ 4.7/5</span>
+              <span>💰 Free + $15/mo</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Notion AI -->
+        <div class="card fade-in searchable-card" data-category="productivity">
+          <div class="card-image-placeholder gradient-3">📝</div>
+          <div class="card-body">
+            <span class="card-tag green">Productivity</span>
+            <h3>Notion AI — Your Smart Workspace</h3>
+            <p>Notion AI supercharges your workspace with writing assistance, task automation, and intelligent knowledge management built right in.</p>
+            <div class="card-meta">
+              <span>⭐ 4.6/5</span>
+              <span>💰 Free + $10/mo</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- DALL-E -->
+        <div class="card fade-in searchable-card" data-category="image">
+          <div class="card-image-placeholder gradient-5">🖼️</div>
+          <div class="card-body">
+            <span class="card-tag blue">Image AI</span>
+            <h3>DALL-E 4 — OpenAI's Image Generator</h3>
+            <p>OpenAI's latest image model creates incredibly detailed and accurate images. Now with better text rendering and more creative control.</p>
+            <div class="card-meta">
+              <span>⭐ 4.7/5</span>
+              <span>💰 Included in ChatGPT+</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Claude -->
+        <div class="card fade-in searchable-card" data-category="chatbot">
+          <div class="card-image-placeholder gradient-6">🧠</div>
+          <div class="card-body">
+            <span class="card-tag pink">Chatbot</span>
+            <h3>Claude — Anthropic's Thoughtful AI</h3>
+            <p>Claude excels at nuanced reasoning, long documents, and careful analysis. A top-tier ChatGPT alternative with a focus on safety and accuracy.</p>
+            <div class="card-meta">
+              <span>⭐ 4.8/5</span>
+              <span>💰 Free + $20/mo</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Jasper -->
+        <div class="card fade-in searchable-card" data-category="writing">
+          <div class="card-image-placeholder gradient-1">✍️</div>
+          <div class="card-body">
+            <span class="card-tag">Writing AI</span>
+            <h3>Jasper AI — Content at Scale</h3>
+            <p>The go-to AI writing tool for marketers. Create blog posts, social media content, ad copy, and emails in seconds with brand-consistent voice.</p>
+            <div class="card-meta">
+              <span>⭐ 4.5/5</span>
+              <span>💰 From $49/mo</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cursor -->
+        <div class="card fade-in searchable-card" data-category="productivity">
+          <div class="card-image-placeholder gradient-5">👨‍💻</div>
+          <div class="card-body">
+            <span class="card-tag blue">Coding AI</span>
+            <h3>Cursor — AI-Powered Code Editor</h3>
+            <p>The VS Code fork that puts AI at the center of your development workflow. Autocomplete, chat, and multi-file editing powered by the best models.</p>
+            <div class="card-meta">
+              <span>⭐ 4.8/5</span>
+              <span>💰 Free + $20/mo</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sora -->
+        <div class="card fade-in searchable-card" data-category="video">
+          <div class="card-image-placeholder gradient-2">🎥</div>
+          <div class="card-body">
+            <span class="card-tag purple">Video AI</span>
+            <h3>Sora — OpenAI's Video Revolution</h3>
+            <p>Generate realistic and creative video scenes from text. Sora sets a new standard for AI video generation with cinema-grade output.</p>
+            <div class="card-meta">
+              <span>⭐ 4.6/5</span>
+              <span>💰 Included in ChatGPT Pro</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comparison CTA -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-section fade-in">
+        <h2>Can't Decide? Compare Tools</h2>
+        <p>We'll help you find the perfect AI tool for your specific needs and budget.</p>
+        <a href="contact.html" class="btn btn-cta">Get a Recommendation ✨</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo"><span>🤖</span> AI Hub</a>
+          <p>Your go-to resource for the best AI tools, tutorials, and tips. Helping you work smarter and earn more with artificial intelligence.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <a href="ai-tools.html">AI Tools</a>
+          <a href="tutorials.html">Tutorials</a>
+          <a href="ai-news.html">AI News</a>
+          <a href="ai-earning.html">Earn with AI</a>
+          <a href="ai-prompts.html">AI Prompts</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+        <div class="footer-col">
+          <h4>Follow Us</h4>
+          <a href="#">Twitter / X</a>
+          <a href="#">YouTube</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 AI Hub. All rights reserved.</span>
+        <div class="footer-social">
+          <a href="#" title="Twitter">𝕏</a>
+          <a href="#" title="YouTube">▶</a>
+          <a href="#" title="LinkedIn">in</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script>
+    function filterTools(category) {
+      const cards = document.querySelectorAll('.card[data-category]');
+      const pills = document.querySelectorAll('.category-pill');
+
+      pills.forEach(p => p.classList.remove('active'));
+      event.target.classList.add('active');
+
+      cards.forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.style.display = '';
+          card.style.animation = 'fadeInUp 0.4s ease forwards';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
+</body>
+</html>

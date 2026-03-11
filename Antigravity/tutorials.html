@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Tutorials — Step-by-Step Guides | AI Hub</title>
+  <meta name="description" content="Learn how to use AI with our easy step-by-step tutorials. From ChatGPT for school to creating AI images and building websites with AI.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+</head>
+<body>
+  <div class="bg-glow"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo"><span>🤖</span> AI Hub</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="ai-tools.html">AI Tools</a>
+        <a href="tutorials.html">Tutorials</a>
+        <a href="ai-news.html">AI News</a>
+        <a href="ai-earning.html">Earn with AI</a>
+        <a href="ai-prompts.html">AI Prompts</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-toggle">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero hero-page">
+    <div class="hero-content">
+      <div class="hero-badge">📚 Learn AI</div>
+      <h1>AI <span class="gradient-text">Tutorials</span> & Guides</h1>
+      <p>Step-by-step tutorials to help you master the most powerful AI tools. From beginner to advanced — we've got you covered.</p>
+    </div>
+  </section>
+
+  <!-- Difficulty Filter -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="categories fade-in" style="margin-bottom: var(--space-3xl);">
+        <button class="category-pill active" onclick="filterTutorials('all')">📚 All Tutorials</button>
+        <button class="category-pill" onclick="filterTutorials('beginner')">🟢 Beginner</button>
+        <button class="category-pill" onclick="filterTutorials('intermediate')">🟡 Intermediate</button>
+        <button class="category-pill" onclick="filterTutorials('advanced')">🔴 Advanced</button>
+      </div>
+
+      <!-- Featured Tutorial -->
+      <div class="featured-grid fade-in" style="margin-bottom: var(--space-3xl);">
+        <div class="featured-card searchable-card" data-level="beginner">
+          <div class="card-image-placeholder gradient-1">🎓</div>
+          <div class="card-body">
+            <div style="display: flex; align-items: center; gap: var(--space-md); margin-bottom: var(--space-md);">
+              <span class="card-tag">Featured</span>
+              <span class="badge badge-beginner">Beginner</span>
+            </div>
+            <h3>How to Use ChatGPT for School — Complete Student Guide</h3>
+            <p>Learn how to use ChatGPT responsibly for research papers, essay writing, studying for exams, and understanding complex concepts. Includes tips on academic integrity and getting the best results.</p>
+            <div class="card-meta">
+              <span>📅 Mar 9, 2026</span>
+              <span>⏱️ 15 min read</span>
+              <span>🔥 Popular</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tutorial Cards -->
+      <div class="cards-grid">
+        <div class="card fade-in searchable-card" data-level="beginner">
+          <div class="card-image-placeholder gradient-2">🎨</div>
+          <div class="card-body">
+            <div style="display: flex; align-items: center; gap: var(--space-md); margin-bottom: var(--space-md);">
+              <span class="card-tag purple">Image AI</span>
+              <span class="badge badge-beginner">Beginner</span>
+            </div>
+            <h3>How to Create AI Images — Beginner's Guide</h3>
+            <p>Learn how to generate stunning images using Midjourney, DALL-E, and Stable Diffusion. From writing your first prompt to advanced techniques.</p>
+            <div class="card-meta">
+              <span>📅 Mar 7, 2026</span>
+              <span>⏱️ 12 min read</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card fade-in searchable-card" data-level="intermediate">
+          <div class="card-image-placeholder gradient-3">🌐</div>
+          <div class="card-body">
+            <div style="display: flex; align-items: center; gap: var(--space-md); margin-bottom: var(--space-md);">
+              <span class="card-tag green">Web Dev</span>
+              <span class="badge badge-intermediate">Intermediate</span>
+            </div>
+            <h3>How to Build a Website with AI</h3>
+            <p>Use AI tools to design, code, and deploy a professional website in hours instead of weeks. Covers v0, Bolt, Cursor, and more.</p>
+            <div class="card-meta">
+              <span>📅 Mar 5, 2026</span>
+              <span>⏱️ 18 min read</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card fade-in searchable-card" data-level="beginner">
+          <div class="card-image-placeholder gradient-4">✍️</div>
+          <div class="card-body">
+            <div style="display: flex; align-items: center; gap: var(--space-md); margin-bottom: var(--space-md);">
+              <span class="card-tag orange">Writing</span>
+              <span class="badge badge-beginner">Beginner</span>
+            </div>
+            <h3>How to Write Blog Posts with AI</h3>
+            <p>A complete guide to using AI for writing blog content that ranks on Google. From ideation to SEO optimization.</p>
+            <div class="card-meta">
+              <span>📅 Mar 3, 2026</span>
+              <span>⏱️ 10 min read</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card fade-in searchable-card" data-level="advanced">
+          <div class="card-image-placeholder gradient-5">🎬</div>
+          <div class="card-body">
+            <div style="display: flex; align-items: center; gap: var(--space-md); margin-bottom: var(--space-md);">
+              <span class="card-tag blue">Video</span>
+              <span class="badge badge-advanced">Advanced</span>
+            </div>
+            <h3>Create Professional Videos with Runway ML</h3>
+            <p>Master AI video generation with Runway ML. Learn scene transitions, style transfer, and how to make content that looks professionally produced.</p>
+            <div class="card-meta">
+              <span>📅 Mar 1, 2026</span>
+              <span>⏱️ 20 min read</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card fade-in searchable-card" data-level="intermediate">
+          <div class="card-image-placeholder gradient-6">🤖</div>
+          <div class="card-body">
+            <div style="display: flex; align-items: center; gap: var(--space-md); margin-bottom: var(--space-md);">
+              <span class="card-tag pink">Automation</span>
+              <span class="badge badge-intermediate">Intermediate</span>
+            </div>
+            <h3>Automate Your Workflow with AI Agents</h3>
+            <p>Set up AI agents that run on autopilot. Automate emails, data analysis, social media posting, and more with no-code tools.</p>
+            <div class="card-meta">
+              <span>📅 Feb 27, 2026</span>
+              <span>⏱️ 14 min read</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card fade-in searchable-card" data-level="advanced">
+          <div class="card-image-placeholder gradient-1">🧠</div>
+          <div class="card-body">
+            <div style="display: flex; align-items: center; gap: var(--space-md); margin-bottom: var(--space-md);">
+              <span class="card-tag">Development</span>
+              <span class="badge badge-advanced">Advanced</span>
+            </div>
+            <h3>Fine-Tuning AI Models — Developer Guide</h3>
+            <p>Learn how to fine-tune open-source language models for your specific use case. Covers LoRA, datasets, and deployment.</p>
+            <div class="card-meta">
+              <span>📅 Feb 25, 2026</span>
+              <span>⏱️ 25 min read</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-section fade-in">
+        <h2>Want a Tutorial on a Specific Topic?</h2>
+        <p>Let us know what you'd like to learn and we'll create a guide for you.</p>
+        <a href="contact.html" class="btn btn-cta">Request a Tutorial 📚</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo"><span>🤖</span> AI Hub</a>
+          <p>Your go-to resource for the best AI tools, tutorials, and tips. Helping you work smarter and earn more with artificial intelligence.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <a href="ai-tools.html">AI Tools</a>
+          <a href="tutorials.html">Tutorials</a>
+          <a href="ai-news.html">AI News</a>
+          <a href="ai-earning.html">Earn with AI</a>
+          <a href="ai-prompts.html">AI Prompts</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+        <div class="footer-col">
+          <h4>Follow Us</h4>
+          <a href="#">Twitter / X</a>
+          <a href="#">YouTube</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 AI Hub. All rights reserved.</span>
+        <div class="footer-social">
+          <a href="#" title="Twitter">𝕏</a>
+          <a href="#" title="YouTube">▶</a>
+          <a href="#" title="LinkedIn">in</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script>
+    function filterTutorials(level) {
+      const cards = document.querySelectorAll('[data-level]');
+      const pills = document.querySelectorAll('.category-pill');
+
+      pills.forEach(p => p.classList.remove('active'));
+      event.target.classList.add('active');
+
+      cards.forEach(card => {
+        if (level === 'all' || card.dataset.level === level) {
+          card.style.display = '';
+          card.style.animation = 'fadeInUp 0.4s ease forwards';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
+</body>
+</html>
